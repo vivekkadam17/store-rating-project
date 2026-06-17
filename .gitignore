@@ -1,0 +1,8 @@
+store-rating-backend/node_modules
+store-rating-backend/dist
+store-rating-backend/.env
+
+store-rating-frontend/node_modules
+store-rating-frontend/dist
+
+.vscode
